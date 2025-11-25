@@ -1,0 +1,79 @@
+=== Selection Sort ===
+Tempo: 12361 ms
+Maior vibracao detectada: 100
+Top 15 picos: 
+1) 100.000 | SENSOR_A2 | Viga Norte - 12º andar | 2025-9-3T6:9:15
+2) 100.000 | SENSOR_H5 | Pilar Central - 7º andar | 2025-9-4T22:30:11
+3) 100.000 | SENSOR_G4 | Laje Inferior | 2025-9-7T4:0:2
+4) 100.000 | SENSOR_F5 | Laje Inferior | 2025-9-4T16:0:38
+5) 100.000 | SENSOR_H2 | Pilar Sul - 4º andar | 2025-9-6T15:33:2
+6) 99.990 | SENSOR_A5 | Pilar Sul - 4º andar | 2025-9-7T21:5:44
+7) 99.990 | SENSOR_D4 | Viga Norte - 12º andar | 2025-9-3T15:26:52
+8) 99.990 | SENSOR_F3 | Viga Central - 8º andar | 2025-9-6T16:41:22
+9) 99.990 | SENSOR_B3 | Cobertura - Lado Norte | 2025-9-5T1:55:12
+10) 99.990 | SENSOR_G5 | Viga Oeste - 6º andar | 2025-9-4T8:29:26
+11) 99.990 | SENSOR_B5 | Pilar Leste - 3º andar | 2025-9-4T17:40:11
+12) 99.990 | SENSOR_H3 | Pilar Leste - 9º andar | 2025-9-3T6:22:37
+13) 99.990 | SENSOR_G3 | Pilar Leste - 9º andar | 2025-9-6T19:39:37
+14) 99.980 | SENSOR_E1 | Pilar Central - 7º andar | 2025-9-6T14:45:32
+15) 99.980 | SENSOR_C1 | Pilar Central - 7º andar | 2025-9-3T20:21:33
+
+=== Bubble Sort ===
+Tempo: 363770.695 ms
+Maior vibracao detectada: 100
+Top 15 picos: 
+1) 100.000 | SENSOR_G4 | Laje Inferior | 2025-9-7T4:0:2
+2) 100.000 | SENSOR_H5 | Pilar Central - 7º andar | 2025-9-4T22:30:11
+3) 100.000 | SENSOR_A2 | Viga Norte - 12º andar | 2025-9-3T6:9:15
+4) 100.000 | SENSOR_F5 | Laje Inferior | 2025-9-4T16:0:38
+5) 100.000 | SENSOR_H2 | Pilar Sul - 4º andar | 2025-9-6T15:33:2
+6) 99.990 | SENSOR_G3 | Pilar Leste - 9º andar | 2025-9-6T19:39:37
+7) 99.990 | SENSOR_D4 | Viga Norte - 12º andar | 2025-9-3T15:26:52
+8) 99.990 | SENSOR_F3 | Viga Central - 8º andar | 2025-9-6T16:41:22
+9) 99.990 | SENSOR_A5 | Pilar Sul - 4º andar | 2025-9-7T21:5:44
+10) 99.990 | SENSOR_B5 | Pilar Leste - 3º andar | 2025-9-4T17:40:11
+11) 99.990 | SENSOR_B3 | Cobertura - Lado Norte | 2025-9-5T1:55:12
+12) 99.990 | SENSOR_G5 | Viga Oeste - 6º andar | 2025-9-4T8:29:26
+13) 99.990 | SENSOR_H3 | Pilar Leste - 9º andar | 2025-9-3T6:22:37
+14) 99.980 | SENSOR_C1 | Pilar Central - 7º andar | 2025-9-3T20:21:33
+15) 99.980 | SENSOR_E1 | Pilar Central - 7º andar | 2025-9-6T14:45:32
+
+=== Insertion Sort ===
+Tempo: 129631.483 ms
+Maior vibracao detectada: 100
+Top 15 picos: 
+1) 100.000 | SENSOR_G4 | Laje Inferior | 2025-9-7T4:0:2
+2) 100.000 | SENSOR_H5 | Pilar Central - 7º andar | 2025-9-4T22:30:11
+3) 100.000 | SENSOR_A2 | Viga Norte - 12º andar | 2025-9-3T6:9:15
+4) 100.000 | SENSOR_F5 | Laje Inferior | 2025-9-4T16:0:38
+5) 100.000 | SENSOR_H2 | Pilar Sul - 4º andar | 2025-9-6T15:33:2
+6) 99.990 | SENSOR_G3 | Pilar Leste - 9º andar | 2025-9-6T19:39:37
+7) 99.990 | SENSOR_D4 | Viga Norte - 12º andar | 2025-9-3T15:26:52
+8) 99.990 | SENSOR_F3 | Viga Central - 8º andar | 2025-9-6T16:41:22
+9) 99.990 | SENSOR_A5 | Pilar Sul - 4º andar | 2025-9-7T21:5:44
+10) 99.990 | SENSOR_B5 | Pilar Leste - 3º andar | 2025-9-4T17:40:11
+11) 99.990 | SENSOR_B3 | Cobertura - Lado Norte | 2025-9-5T1:55:12
+12) 99.990 | SENSOR_G5 | Viga Oeste - 6º andar | 2025-9-4T8:29:26
+13) 99.990 | SENSOR_H3 | Pilar Leste - 9º andar | 2025-9-3T6:22:37
+14) 99.980 | SENSOR_C1 | Pilar Central - 7º andar | 2025-9-3T20:21:33
+15) 99.980 | SENSOR_E1 | Pilar Central - 7º andar | 2025-9-6T14:45:32
+
+=== Merge Sort ===
+Tempo: 209.204 ms
+Maior vibracao detectada: 100
+Top 15 picos: 
+1) 100.000 | SENSOR_E5 | Pilar Leste - 3º andar | 2025-9-5T22:18:16
+2) 100.000 | SENSOR_C5 | Laje Inferior | 2025-9-3T0:59:58
+3) 100.000 | SENSOR_C1 | Viga Central - 8º andar | 2025-9-7T23:4:12
+4) 100.000 | SENSOR_H5 | Pilar Oeste - 5º andar | 2025-9-3T5:24:36
+5) 100.000 | SENSOR_E1 | Pilar Sul - 4º andar | 2025-9-4T8:31:35
+6) 99.990 | SENSOR_A4 | Viga Oeste - 6º andar | 2025-9-3T10:30:54
+7) 99.990 | SENSOR_B3 | Viga Norte - 12º andar | 2025-9-5T9:11:3
+8) 99.990 | SENSOR_H5 | Pilar Central - 7º andar | 2025-9-3T20:6:45
+9) 99.990 | SENSOR_A2 | Laje Térreo | 2025-9-7T14:22:48
+10) 99.990 | SENSOR_H2 | Pilar Oeste - 5º andar | 2025-9-6T4:54:10
+11) 99.990 | SENSOR_F2 | Pilar Leste - 3º andar | 2025-9-6T19:40:14
+12) 99.990 | SENSOR_H4 | Pilar Norte - 2º andar | 2025-9-6T15:59:56
+13) 99.990 | SENSOR_F1 | Viga Oeste - 6º andar | 2025-9-7T20:51:25
+14) 99.980 | SENSOR_H4 | Pilar Central - 7º andar | 2025-9-4T9:8:11
+15) 99.980 | SENSOR_C3 | Cobertura - Lado Norte | 2025-9-7T1:14:7
